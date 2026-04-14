@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\bin\Debug\net10.0\class_0414_3.exe
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\bin\Debug\net10.0\class_0414_3.deps.json
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\bin\Debug\net10.0\class_0414_3.runtimeconfig.json
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\bin\Debug\net10.0\class_0414_3.dll
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\bin\Debug\net10.0\class_0414_3.pdb
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.dll
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\refint\class_0414_3.dll
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.pdb
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\class_0414_3.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\class_0414_3\class_0414_3\obj\Debug\net10.0\ref\class_0414_3.dll
